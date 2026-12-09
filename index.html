@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fathin Difa Robbani – LLM Human Simulation Researcher</title>
 <meta name="author" content="Fathin Difa Robbani">
-<meta name="description" content="Fathin Difa Robbani is an independent researcher in Jakarta, Indonesia, working on LLM-based human simulation, computational social science, and interpretability.">
+<meta name="description" content="Fathin Difa Robbani is an AI researcher with a sociology background in Jakarta, Indonesia, studying LLM-based human simulation, population fidelity, and interpretability.">
 <link rel="canonical" href="https://fathin-difa-robbani.github.io/">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Fathin Difa Robbani">
-<meta property="og:description" content="Independent researcher working on LLM-based human simulation, computational social science, and interpretability.">
+<meta property="og:description" content="AI researcher studying LLM-based human simulation, population fidelity, and interpretability.">
 <meta property="og:url" content="https://fathin-difa-robbani.github.io/">
 <meta property="og:image" content="https://fathin-difa-robbani.github.io/images/profile.jpg">
 <meta name="twitter:card" content="summary">
@@ -20,10 +20,10 @@
   "name": "Fathin Difa Robbani",
   "url": "https://fathin-difa-robbani.github.io/",
   "image": "https://fathin-difa-robbani.github.io/images/profile.jpg",
-  "jobTitle": "Independent Researcher",
+  "jobTitle": "AI Researcher",
   "address": { "@type": "PostalAddress", "addressLocality": "Jakarta", "addressCountry": "ID" },
   "alumniOf": { "@type": "CollegeOrUniversity", "name": "Gadjah Mada University" },
-  "knowsAbout": ["Large language models", "LLM-based human simulation", "Computational social science", "Mechanistic interpretability", "Public opinion"],
+  "knowsAbout": ["Large language models", "LLM-based human simulation", "Population fidelity", "Public opinion", "Multilingual NLP", "Interpretability"],
   "sameAs": [
     "https://scholar.google.com/citations?user=To9PM9gAAAAJ",
     "https://orcid.org/0009-0000-6184-8919",
@@ -220,10 +220,9 @@
     <a class="brand" href="#about">Fathin Difa Robbani</a>
     <ul class="menu" id="menu">
       <li><a href="#about">About me</a></li>
-      <li><a href="#publications">Publications</a></li>
       <li><a href="#research">Research</a></li>
+      <li><a href="#publications">Publications</a></li>
       <li><a href="#industry">Industry</a></li>
-      <li><a href="#teaching">Teaching</a></li>
     </ul>
     <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme" title="Theme"><i class="fas fa-moon"></i></button>
   </div>
@@ -238,7 +237,7 @@
         <img class="avatar" src="images/profile.jpg" alt="Fathin Difa Robbani" width="270" height="270">
         <div class="portrait-title">
           <h2>Fathin Difa Robbani</h2>
-          <h3>Independent Researcher<br>LLM Human Simulation &amp; Computational Social Science</h3>
+          <h3>AI Researcher<br>LLM Human Simulation &amp; Interpretability</h3>
           <h3>Jakarta, Indonesia</h3>
         </div>
         <ul class="network-icon">
@@ -253,15 +252,15 @@
       <div class="about-body">
         <h1>About me</h1>
         <p>
-          I study how large language models (LLMs) can become faithful simulators of human behavior, such as survey responses,
-          by capturing the heterogeneity of real populations rather than merely producing human-like answers.
+          I study why LLMs used as simulated survey respondents erase the differences between groups. Across 66 countries in
+          the World Values Survey, I find that a model's internal representations predict how each country answers about as
+          well as public facts such as religion and income. Early results suggest that its own answers barely use this
+          knowledge. A base model hedges near 50/50 for every country, and its instruction-tuned version gives nearly every
+          country the same confident answer.
         </p>
         <p>
-          Trained in both Sociology and Computer Science, I work at the intersection of computational social science, NLP, and
-          mechanistic interpretability. My current work examines how LLMs internally represent demographic identity. I find that
-          some of these representations mirror the structure of real survey data, yet do not drive the model's outputs: there is
-          a gap between what a model <em>represents</em> and what it <em>uses</em>. I aim to close this gap by developing
-          training objectives and models that recover real differences between social groups.
+          As an AI researcher with a sociology background, I combine survey methodology with interpretability to measure and
+          recover between-group diversity, starting with Southeast Asia.
         </p>
 
         <div class="about-cols">
@@ -269,10 +268,10 @@
             <div class="section-subheading">Interests</div>
             <ul class="ul-interests">
               <li>LLM-based human simulation</li>
-              <li>Computational social science</li>
-              <li>Public opinion &amp; survey methodology</li>
-              <li>Mechanistic interpretability</li>
-              <li>Calibration</li>
+              <li>Population fidelity</li>
+              <li>Public opinion</li>
+              <li>Multilingual NLP</li>
+              <li>Interpretability</li>
             </ul>
           </div>
           <div>
@@ -282,7 +281,7 @@
                 <i class="fas fa-graduation-cap"></i>
                 <div>
                   <p class="course">Master of Computer Science (Artificial Intelligence), 2025</p>
-                  <p class="institution">Gadjah Mada University · GPA 3.98/4.00</p>
+                  <p class="institution">Gadjah Mada University · GPA 3.96/4.00</p>
                 </div>
               </li>
               <li>
@@ -299,18 +298,74 @@
     </div>
   </section>
 
+  <!-- ===== Research Experience ===== -->
+  <section id="research" class="home-section">
+    <div class="container row">
+      <div class="section-heading"><h1>Research Experience</h1></div>
+      <div>
+        <ul class="exp">
+          <li>
+            <i class="fas fa-earth-asia"></i>
+            <div>
+              <div class="role">Where Do Cross-Country Differences Get Lost? Representation vs. Answers in LLM Survey Simulation <span class="status">Working title</span></div>
+              <div class="meta">Research collaboration with Dr. Rifki Afina Putri, Universitas Gadjah Mada · Nov 2026 – present · Paper in preparation</div>
+              <ul class="bullets">
+                <li>Compare what Qwen2.5-7B (base and instruction-tuned) represents internally about 66 countries with World Values Survey wave 7, and what it says in its answers, using representational similarity analysis (RSA), linear probes and controls for country-name similarity.</li>
+                <li>Activations encode which countries resemble which beyond name similarity (partial RSA 0.28–0.30 after the name control). This is one general picture per country, not one per question, and it predicts country answers about as well as public facts such as religion and income.</li>
+                <li>Early results: the model's own answers barely use this knowledge. The base model hedges near 50/50 for every country; the instruction-tuned model gives nearly every country the same confident answer. In pilots, a trivial "average of other countries" baseline beats every model on EMD, motivating evaluation that reports spread and entropy next to distance.</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <i class="fas fa-flask"></i>
+            <div>
+              <div class="role">Readable, Faithful, Used: Three Dissociable Properties of Demographic Identity in a Language Model <a href="#publications">[P1]</a></div>
+              <div class="meta">Independent research · Aug 2026 – present · Sole-authored preprint</div>
+              <ul class="bullets">
+                <li>Self-initiated project on whether LLMs use the demographic identity they represent, scored against Pew survey data for 169 intersectional groups.</li>
+                <li>Found that representational fidelity and causal use dissociate: individual attention heads mirror real opinion structure (ρ up to 0.63), yet layer-wise activation patching shows the strongest causal pathway runs through one of the <em>least</em> faithful attribute types.</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <i class="fas fa-location-dot"></i>
+            <div>
+              <div class="role">Do LLM Recommenders Use the Personas They Are Given? A Pilot on GenUP <span class="status">Working title</span></div>
+              <div class="meta">Pilot study with Flora Salim's group, UNSW Sydney · Sep 2026 – present</div>
+              <ul class="bullets">
+                <li>Tested whether GenUP, an LLM next-location recommender, uses the text profile it is conditioned on: removing the place IDs listed in the profile drops accuracy to the no-profile level (26.9% → 24.8% vs. 24.6%), so the persona text itself adds almost nothing.</li>
+                <li>Data checks: most profile attributes are near-constant across users (e.g. socio-economic status "middle" for 96.5%); the model predicts an already-visited place 67% of the time against 37% real revisits; behaviour-derived attributes carry signal on held-out check-ins.</li>
+                <li>Next: testing whether personas given as parameters (per-attribute LoRA modules) are used where text personas are not.</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <i class="fas fa-language"></i>
+            <div>
+              <div class="role">Sublayer Dominance in the Emergence of Language Specificity in Multilingual LLMs <a href="#publications">[P2]</a></div>
+              <div class="meta">Co-author, with J. A. Lopo, W. L. Muhamad and T. H. Wong · Sep 2026 – present · Paper in preparation</div>
+              <ul class="bullets">
+                <li>Attributing the emergence of language identity to attention vs. MLP sublayers with Shapley values; recovering language directions from translation pairs and unembedding rows, calibrated against random-direction baselines.</li>
+              </ul>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
   <!-- ===== Publications ===== -->
   <section id="publications" class="home-section">
     <div class="container row">
       <div class="section-heading"><h1>Publications</h1></div>
       <div>
         <div class="card-simple">
-          <div class="article-metadata"><span class="me">Fathin Difa Robbani</span> · 2026 · arXiv preprint</div>
+          <div class="article-metadata">[P1] <span class="me">Fathin Difa Robbani</span> · 2026 · arXiv preprint</div>
           <div class="article-title"><a href="https://arxiv.org/abs/2608.18768">Readable, Faithful, Used: Three Dissociable Properties of Demographic Identity in a Language Model</a></div>
           <p>
             Individual attention heads encode group identity in a way that matches real-world opinion structure across 169
             intersectional groups, yet causal interventions show that the model's outputs rely on one of the <em>least</em>
-            faithful pathways, which can push answers away from survey truth.
+            faithful pathways.
           </p>
           <div class="btn-links">
             <a href="https://arxiv.org/abs/2608.18768"><i class="fas fa-scroll"></i>arXiv</a>
@@ -320,85 +375,22 @@
         </div>
 
         <div class="card-simple">
-          <div class="article-metadata">J. A. Lopo, W. Leksono, T. H. Wong, <span class="me">F. D. Robbani</span> · 2026 · Manuscript in preparation</div>
+          <div class="article-metadata">[P2] J. A. Lopo, W. L. Muhamad, T. H. Wong, <span class="me">F. D. Robbani</span> · 2026 · Manuscript in preparation</div>
           <div class="article-title">Sublayer Dominance in the Emergence of Language Specificity in Multilingual LLMs</div>
           <p>
             Attributes the emergence of language identity to attention vs. MLP sublayers using Shapley values, with language
             directions recovered from two independent sources and calibrated against random-direction baselines.
           </p>
         </div>
-      </div>
-    </div>
-  </section>
 
-  <!-- ===== Research Experience ===== -->
-  <section id="research" class="home-section">
-    <div class="container row">
-      <div class="section-heading"><h1>Research Experience</h1></div>
-      <div>
-        <ul class="exp">
-          <li>
-            <i class="fas fa-flask"></i>
-            <div>
-              <div class="role">Independent Researcher, LLM Human Simulation</div>
-              <div class="meta">Jakarta · Aug 2026 – present</div>
-              <div class="project">Readable, Faithful, Used <a href="#publications">[P1]</a></div>
-              <ul class="bullets">
-                <li>Asked why LLM survey simulators produce homogeneous, unfaithful group answers. Used representational similarity analysis against Pew ATP ground truth across 169 intersectional demographic groups to score 1,089 read-out locations in Mistral-7B.</li>
-                <li>Found individual attention heads whose representations of group identity match real-world opinion structure (selection-corrected ρ up to 0.63), beating the standard residual read-out and a lexical baseline. The finding replicates at a family-specific address in Qwen3-8B.</li>
-                <li>Showed through layer-wise causal interventions that causal use does not follow fidelity. The strongest causal pathway sits in one of the <em>least</em> faithful attribute types (exact p = 0.002), and a donor-control experiment shows it can push outputs <em>away</em> from survey truth.</li>
-                <li>Released a fully reproducible pipeline: the main causal statistics can be re-run on CPU from the shipped data.</li>
-              </ul>
-              <div class="project">Group-Resolved Calibration <span class="status">In progress</span></div>
-              <ul class="bullets">
-                <li>Building on [P1]'s finding that group differences on individual survey questions are hard to recover from model representations, I am developing a training objective that directly targets how each group deviates from the population average, rather than matching group-level distributions as prior work does.</li>
-                <li>Testing whether frozen probes can recover this signal or whether it requires fine-tuning (LoRA), to establish whether the signal is absent from the model or has simply never been trained for.</li>
-              </ul>
-            </div>
-          </li>
-          <li>
-            <i class="fas fa-users"></i>
-            <div>
-              <div class="role">Collaborative Researcher, Multilingual LLM Interpretability</div>
-              <div class="meta">Sep 2026 – present · <a href="#publications">[P2]</a></div>
-              <ul class="bullets">
-                <li>Attributing the emergence of language identity to attention vs. MLP sublayers using Shapley values, which makes the attribution independent of execution order.</li>
-                <li>Recovering language directions from two independent sources (residual differences between translation pairs; vocabulary-space unembedding rows), calibrated against random-direction baselines.</li>
-              </ul>
-            </div>
-          </li>
-          <li>
-            <i class="fas fa-microchip"></i>
-            <div>
-              <div class="role">Deep Learning Researcher, Finshot Inc.</div>
-              <div class="meta">Jakarta · Nov 2024 – Dec 2025</div>
-              <ul class="bullets">
-                <li>Ran applied research on cross-domain face verification (selfie ↔ ID card) under scarce labels, using metric learning (Multi-Similarity, Circle, Triplet losses), synthetic data, and domain adaptation.</li>
-                <li>Built PyTorch training and evaluation pipelines from scratch; raised real-world matching accuracy from ~70% to 94% (93% recall) through iterative, diagnosis-driven experimentation (ROC analysis, hard-negative mining).</li>
-              </ul>
-            </div>
-          </li>
-          <li>
-            <i class="fas fa-graduation-cap"></i>
-            <div>
-              <div class="role">Master's Thesis Research, Gadjah Mada University</div>
-              <div class="meta">2024 – 2025</div>
-              <ul class="bullets">
-                <li>Applied adaptive meta-learner-based knowledge distillation to compress TP-GAN face frontalization while preserving downstream recognition quality.</li>
-              </ul>
-            </div>
-          </li>
-          <li>
-            <i class="fas fa-graduation-cap"></i>
-            <div>
-              <div class="role">Bachelor's Thesis Research, Gadjah Mada University</div>
-              <div class="meta">2022 – 2023</div>
-              <ul class="bullets">
-                <li>Mapped the power struggle between actors over labor and investment issues in Indonesia's Omnibus Law, using social network analysis of Twitter data to identify opinion communities and influential actors. This was my first work on measuring public opinion computationally, and it led to my current research.</li>
-              </ul>
-            </div>
-          </li>
-        </ul>
+        <div class="card-simple">
+          <div class="article-metadata">[P3] W. L. Muhamad, D. A. Dzulhijjah, <span class="me">F. D. Robbani</span>, D. A. Tyas · 2025 · IEEE ICADEIS</div>
+          <div class="article-title"><a href="https://doi.org/10.1109/ICADEIS65852.2025.10933173">On-Edge Device Optimization Using Multiple Classification Method for a Cat and Dog Audio Classifier</a></div>
+          <p>2025 International Conference on Advancement in Data Science, E-learning and Information System (ICADEIS), IEEE, pp. 1–6.</p>
+          <div class="btn-links">
+            <a href="https://doi.org/10.1109/ICADEIS65852.2025.10933173"><i class="fas fa-link"></i>DOI</a>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -412,42 +404,20 @@
           <li>
             <i class="fas fa-briefcase"></i>
             <div>
-              <div class="role">Data Science Manager, WPP Media Indonesia (Unilever account)</div>
-              <div class="meta">Jan 2026 – present</div>
+              <div class="role">Data Science Manager, WPP Media Indonesia</div>
+              <div class="meta">Jakarta · Jan 2026 – present</div>
               <ul class="bullets">
-                <li>Lead data science for a major FMCG account. Built LLM agent infrastructure (MCP servers over a BigQuery warehouse, with a semantic safety layer) and a multimodal system for analyzing marketing creatives.</li>
-                <li>Open-sourced distilled references: <a href="https://github.com/fathindifa26/whatsapp-data-agent">whatsapp-data-agent</a>, <a href="https://github.com/fathindifa26/lineage-anywhere">lineage-anywhere</a>.</li>
+                <li>Lead data science for a major FMCG account: LLM agent infrastructure (MCP servers over a BigQuery warehouse) and a multimodal system for analysing marketing creatives.</li>
               </ul>
             </div>
           </li>
           <li>
-            <i class="fas fa-briefcase"></i>
+            <i class="fas fa-microchip"></i>
             <div>
-              <div class="role">Founding Engineer (part-time), Menilik.id</div>
-              <div class="meta">Feb 2026 – present</div>
+              <div class="role">Deep Learning Researcher, Finshot Inc.</div>
+              <div class="meta">Jakarta · Nov 2024 – Dec 2025</div>
               <ul class="bullets">
-                <li>Sole engineer building a multi-agent LLM system (LangGraph) that serves Indonesian-language hospital patients over WhatsApp.</li>
-              </ul>
-            </div>
-          </li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== Teaching ===== -->
-  <section id="teaching" class="home-section">
-    <div class="container row">
-      <div class="section-heading"><h1>Teaching</h1></div>
-      <div>
-        <ul class="exp">
-          <li>
-            <i class="fas fa-chalkboard-teacher"></i>
-            <div>
-              <div class="role">Data Science Lecturer, Purwadhika Digital Technology School</div>
-              <div class="meta">Apr 2023 – Nov 2024</div>
-              <ul class="bullets">
-                <li>Designed and taught a full curriculum (Python, SQL, statistics, visualization, machine learning) to career-switching adults; 100% of alumni employed within 3.5 months.</li>
+                <li>Cross-domain face verification (selfie ↔ ID card) under scarce labels with metric learning, synthetic data and domain adaptation; raised real-world matching accuracy from ~70% to 94% through diagnosis-driven experimentation.</li>
               </ul>
             </div>
           </li>
